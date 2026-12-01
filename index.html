@@ -16,6 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="assets/home.css?v=5"/>
+<link rel="stylesheet" href="assets/home-v2.css?v=1"/>
 <link rel="stylesheet" href="assets/motion.css?v=4"/>
 <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -25,10 +26,9 @@
   <div class="nav-inner">
     <a class="nav-logo" href="index.html">Brandon Lee</a>
     <div class="nav-links">
-      <a href="#leadership" class="hide-sm">Approach</a>
-      <a href="#how-i-work" class="hide-sm">How I Work</a>
       <a href="#work">Work</a>
-      <a href="pmo.html" class="hide-sm">Operating Model</a>
+      <a href="#approach" class="hide-sm">Approach</a>
+      <a href="#communicate" class="hide-sm">How I Communicate</a>
       <a href="#about" class="hide-sm">About</a>
       <a href="PM_Brandon_Lee.pdf" target="_blank" rel="noopener" class="hide-sm">Resume</a>
       <a class="nav-cta" href="#contact">Contact</a>
@@ -40,10 +40,10 @@
 <header class="hero" id="home">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow fu">Senior Technical Program Manager · Austin, TX</p>
-      <h1 class="hero-title fu">Brandon Lee.</h1>
-      <p class="hero-lede fu">I turn strategy into operating results, and I own the outcome.</p>
-      <p class="hero-sub fu">Fourteen years leading platform, systems, and transformation programs across Product, Engineering, Data, and Operations. I frame the business problem, set the strategy, make the architectural and investment calls, and build the operating model that delivers at scale.</p>
+      <p class="eyebrow fu">Brandon Lee · Senior Technical Program Manager · Austin, TX</p>
+      <h1 class="hero-thesis fu">Most organizations don't fail at strategy.</h1>
+      <p class="hero-thesis-2 fu">They fail in the gap between the strategy and the teams that have to execute it. <b>I close that gap.</b></p>
+      <p class="hero-sub fu">Fourteen years leading platform, systems, and transformation programs across Product, Engineering, Data, and Operations, from the executive room to the dependency map.</p>
       <div class="hero-btns fu">
         <a href="#work" class="btn btn-dark">See the work</a>
         <a href="PM_Brandon_Lee.pdf" target="_blank" rel="noopener" class="btn btn-light">Resume (PDF)</a>
@@ -55,20 +55,16 @@
       <div class="profile-name">Brandon Lee</div>
       <div class="profile-role">Senior Technical Program Manager</div>
       <dl class="profile-list">
-        <div><dt>Systems</dt><dd>Dependency maps · constraints · operating mechanisms</dd></div>
-        <div><dt>Strategy</dt><dd>Business cases · portfolio sequencing · C-suite decision rights</dd></div>
-        <div><dt>Technology</dt><dd>API contracts · data schemas · integrations · AI automation · predictive models · SQL · Python</dd></div>
-        <div><dt>Ownership</dt><dd>End to end · budget, vendors, roadmap, P&amp;L · go/no-go · team of PMs</dd></div>
-        <div><dt>Execution</dt><dd>Readiness gates · engineering triage · 25+ markets, 0 P0/P1</dd></div>
-        <div><dt>Delivery</dt><dd>Release cadence · cutover · hypercare · 10+ enterprise accounts live</dd></div>
-        <div><dt>Education</dt><dd>MBA, IT Management</dd></div>
+        <div><dt>Owns</dt><dd>Strategy, delivery &amp; results · go/no-go · P&amp;L</dd></div>
+        <div><dt>Leads</dt><dd>Product, Engineering, Data &amp; Ops · a team of PMs</dd></div>
+        <div><dt>Builds</dt><dd>APIs · data schemas · AI automation · SQL · Python</dd></div>
+        <div><dt>Scale</dt><dd>25+ markets · 10+ enterprise accounts · 15–20 initiatives</dd></div>
       </dl>
     </aside>
   </div>
-
   <div class="wrap">
     <div class="stats fu">
-      <div class="stat"><div class="stat-num">25+</div><div class="stat-lbl">Markets launched in 9 months, zero P0/P1 incidents</div></div>
+      <div class="stat"><div class="stat-num">25+</div><div class="stat-lbl">Markets in 9 months, zero P0/P1 incidents</div></div>
       <div class="stat"><div class="stat-num">−35%</div><div class="stat-lbl">Platform time-to-launch</div></div>
       <div class="stat"><div class="stat-num">91%</div><div class="stat-lbl">Forecast accuracy, up from 78%</div></div>
       <div class="stat"><div class="stat-num">18%</div><div class="stat-lbl">Operating cost cut, payback under 4 months</div></div>
@@ -76,129 +72,45 @@
   </div>
 </header>
 
-<!-- LEADERSHIP -->
-<section class="section section-alt" id="leadership">
-  <div class="wrap">
-    <p class="eyebrow fu">How I lead</p>
-    <h2 class="h2 fu">Accountable for outcomes.<br><span class="muted">Not just plans.</span></h2>
-    <p class="intro fu">Six disciplines I bring to every program, from framing the problem to sustaining the result. Each one is backed by a measured outcome.</p>
-    <div class="pillars">
-      <article class="pillar t-sage fu">
-        <div class="pillar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7 7l3.8 9M17 7l-3.8 9M7.2 6h9.6"/></svg></div>
-        <h3>Systems thinking</h3>
-        <p>I see a program as an operating system, not a project plan: people, platforms, data, and decisions, and how each constrains the others. I find the binding constraint and design the mechanism that removes it. At Recyclops that meant running a platform rebuild and a national expansion as one integrated program, so neither stalled the other.</p>
-        <div class="proof">Dependency maps · constraints · operating mechanisms</div>
-      </article>
-      <article class="pillar t-blue fu">
-        <div class="pillar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></div>
-        <h3>Strategy</h3>
-        <p>I tie every program decision to business value and make the trade-offs others defer. I originated the Recyclops expansion model for new enterprise offerings, paused KT Impact go-lives to standardize integrations, a short-term cost that made every later launch 35% faster, and established C-suite decision rights that tied investment to KPIs.</p>
-        <div class="proof">Expansion strategy · portfolio governance · investment priorities</div>
-      </article>
-      <article class="pillar t-clay fu">
-        <div class="pillar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg></div>
-        <h3>Technology</h3>
-        <p>I bring the technical judgment to lead engineering decisions, not just track them. I set the integration architecture, from API contracts and data schemas to the rules that keep systems in agreement, and build parts of it hands-on. That architecture connected five systems at Recyclops and lifted forecast accuracy from 78% to 91% at YETI.</p>
-        <div class="proof">APIs · schemas · AI automation · predictive models · SQL · Python</div>
-      </article>
-      <article class="pillar t-sand fu">
-        <div class="pillar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6.3L12 16.8 6.5 19.5l1-6.3L3 8.9 9 8z"/></svg></div>
-        <h3>Ownership</h3>
-        <p>I take single-point accountability for outcomes, including the ones I don't directly control. I've held go/no-go authority across 25+ market launches, led a team of project managers, controlled budget, vendors, and roadmap at KT Impact, and carried P&amp;L authority as Product Owner at FIFCO.</p>
-        <div class="proof">Single accountable owner · people leader · P&amp;L authority</div>
-      </article>
-      <article class="pillar t-plum fu">
-        <div class="pillar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h12M13 6l6 6-6 6"/></svg></div>
-        <h3>Execution</h3>
-        <p>I install the operating cadence that turns strategy into predictable results: readiness gates with named owners, one cross-team triage ranked by customer impact, and disciplined go/no-go decisions. The result was 25+ markets in nine months, 60% ahead of roadmap, with zero P0/P1 incidents.</p>
-        <div class="proof">Readiness gates · triage · go/no-go</div>
-      </article>
-      <article class="pillar t-blue fu">
-        <div class="pillar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></div>
-        <h3>Delivery</h3>
-        <p>I measure success by sustained adoption and business impact, not launch dates. Release governance and SLA thresholds took a new platform to 10+ enterprise accounts with downtime cut from 8.5% to 6.6%. Phased cutover and change management held adoption at 90% after handoff.</p>
-        <div class="proof">Release cadence · cutover · hypercare · adoption</div>
-      </article>
+<!-- PROOF: a diagram up front -->
+<section class="section section-alt proof-sec">
+  <div class="wrap proof-grid">
+    <div class="proof-copy">
+      <p class="eyebrow fu">How I think</p>
+      <h2 class="h2 fu">Every program is a system.<br><span class="muted">I find the constraint.</span></h2>
+      <p class="intro fu">At KT Impact, three external data feeds and a fleet of enterprise customers all depended on one platform that wasn't production-stable. I mapped it, found the constraint, and paused new go-lives to standardize the integrations. Every launch after that was 35% faster.</p>
+      <a href="enterprise-platform.html" class="link fu">Read the case study <span aria-hidden="true">›</span></a>
     </div>
+    <figure class="artifact fu t-blue"><svg viewBox="0 0 780 360" role="img" aria-label="Data flow for the EV lane-matching platform" xmlns="http://www.w3.org/2000/svg"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1f"/></marker><marker id="ahs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1f"/></marker></defs><rect x="20" y="30" width="200" height="60" rx="10" fill="#ffffff" stroke="#6a82a0" stroke-opacity=".6"/><text x="120.0" y="53.0" text-anchor="middle" dominant-baseline="middle" fill="#1d1d1f" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="14" font-weight="700">Telematics feeds</text><text x="120.0" y="71.0" text-anchor="middle" dominant-baseline="middle" fill="#6e6e73" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="10">location · charge state</text><rect x="20" y="150" width="200" height="60" rx="10" fill="#ffffff" stroke="#6a82a0" stroke-opacity=".6"/><text x="120.0" y="173.0" text-anchor="middle" dominant-baseline="middle" fill="#1d1d1f" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="14" font-weight="700">Routing / freight lanes</text><text x="120.0" y="191.0" text-anchor="middle" dominant-baseline="middle" fill="#6e6e73" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="10">lane + load data</text><rect x="20" y="270" width="200" height="60" rx="10" fill="#ffffff" stroke="#6a82a0" stroke-opacity=".6"/><text x="120.0" y="293.0" text-anchor="middle" dominant-baseline="middle" fill="#1d1d1f" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="14" font-weight="700">Charging networks</text><text x="120.0" y="311.0" text-anchor="middle" dominant-baseline="middle" fill="#6e6e73" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="10">availability · location</text><rect x="300" y="120" width="200" height="120" rx="10" fill="#ffffff" stroke="#1d1d1f" stroke-opacity=".6"/><text x="400.0" y="180.0" text-anchor="middle" dominant-baseline="middle" fill="#1d1d1f" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="14" font-weight="700">Lane-matching platform</text><text x="400" y="200" text-anchor="middle" fill="#6e6e73" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="10">API contracts · data schemas</text><text x="400" y="216" text-anchor="middle" fill="#6e6e73" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="10">SLA thresholds</text><rect x="580" y="90" width="180" height="70" rx="10" fill="#ffffff" stroke="#6b8f71" stroke-opacity=".6"/><text x="670.0" y="118.0" text-anchor="middle" dominant-baseline="middle" fill="#1d1d1f" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="14" font-weight="700">Enterprise accounts</text><text x="670.0" y="136.0" text-anchor="middle" dominant-baseline="middle" fill="#6e6e73" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="10">10+ live in production</text><rect x="580" y="220" width="180" height="70" rx="10" fill="#ffffff" stroke="#b07a62" stroke-opacity=".6"/><text x="670.0" y="248.0" text-anchor="middle" dominant-baseline="middle" fill="#1d1d1f" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="14" font-weight="700">Weekly triage</text><text x="670.0" y="266.0" text-anchor="middle" dominant-baseline="middle" fill="#6e6e73" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="10">ranked by customer impact</text><line x1="220" y1="60" x2="298" y2="150" stroke="#a1a1a6" stroke-width="1.5" marker-end="url(#ah)"/><line x1="220" y1="180" x2="298" y2="180" stroke="#a1a1a6" stroke-width="1.5" marker-end="url(#ah)"/><line x1="220" y1="300" x2="298" y2="210" stroke="#a1a1a6" stroke-width="1.5" marker-end="url(#ah)"/><line x1="500" y1="160" x2="578" y2="125" stroke="#a1a1a6" stroke-width="1.5" marker-end="url(#ah)"/><text x="528" y="112" text-anchor="middle" fill="#424245" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="10">go-live</text><line x1="670" y1="160" x2="670" y2="218" stroke="#a1a1a6" stroke-width="1.5" marker-end="url(#ah)"/><text x="712" y="192" text-anchor="middle" fill="#424245" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="10">incidents</text><line x1="578" y1="255" x2="502" y2="215" stroke="#a1a1a6" stroke-width="1.5" marker-end="url(#ah)"/><text x="520" y="262" text-anchor="middle" fill="#424245" font-family="-apple-system,BlinkMacSystemFont,Inter,sans-serif" font-size="10">fixes / scope</text></svg><figcaption>Platform data flow, KT Impact. Illustrative reconstruction; no client data.</figcaption></figure>
   </div>
 </section>
 
-<!-- HOW I WORK -->
-<section class="section section-alt traits-sec" id="how-i-work">
+<!-- BELIEFS -->
+<section class="section beliefs-sec">
   <div class="wrap">
-    <p class="eyebrow fu">How I work</p>
-    <h2 class="h2 fu">Clear when it's ambiguous.<br><span class="muted">Fast without cutting corners.</span></h2>
-    <p class="intro fu">The working habits behind the results: how I handle engineering trade-offs, unclear starting points, deadline pressure, and teams I don't directly manage.</p>
-    <div class="traits">
-      <article class="trait t-clay fu">
-        <div class="trait-head">
-          <div class="pillar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
-          <h3>Technical fluency</h3>
-        </div>
-        <p class="trait-thesis">I understand product and engineering constraints well enough to ask the right questions, scope honestly, and never make a hand-wavy commitment.</p>
-        <ul class="trait-list">
-          <li>Work through API contracts, data schemas, and integration requirements with Engineering before a date is promised.</li>
-          <li>Size scope against real capacity, release cadence, and SLA thresholds, not against what stakeholders hope for.</li>
-          <li>Translate customer and executive asks into technical requirements engineers can estimate and own.</li>
-        </ul>
-        <div class="trait-proof"><b>−35%</b> time-to-launch at KT Impact, after matching customer commitments to what Engineering could actually ship.</div>
-      </article>
-      <article class="trait t-sage fu">
-        <div class="trait-head">
-          <div class="pillar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></div>
-          <h3>Structure from ambiguity</h3>
-        </div>
-        <p class="trait-thesis">I don't wait for perfect clarity. I create the structure that produces it: what matters, what's blocked, who owns what, and which decision has to happen next.</p>
-        <ul class="trait-list">
-          <li>Map the program early: priorities, blockers, owners, and the open decisions holding each one up.</li>
-          <li>Write decision rights down early, so escalations have somewhere to go instead of stalling.</li>
-          <li>Turn an evolving strategy into a sequenced plan with exit criteria, then tighten it as facts arrive.</li>
-        </ul>
-        <div class="trait-proof"><b>25+</b> markets in nine months at Recyclops, starting from a new service model with no playbook and a platform being rebuilt underneath it.</div>
-      </article>
-      <article class="trait t-blue fu">
-        <div class="trait-head">
-          <div class="pillar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M5 7l-2.5 6a3 3 0 0 0 5 0zM19 7l-2.5 6a3 3 0 0 0 5 0zM8 21h8"/></svg></div>
-          <h3>Urgency with discipline</h3>
-        </div>
-        <p class="trait-thesis">I move quickly, but I don't skip the basics: owners, dates, risks, dependencies, decisions, and follow-up.</p>
-        <ul class="trait-list">
-          <li>Every workstream has a named owner, a date, and its risks and dependencies in the open.</li>
-          <li>Decisions are logged, and follow-ups are closed before the next forum, not carried into it.</li>
-          <li>Readiness gates hold the line: nothing launches with an unowned risk.</li>
-        </ul>
-        <div class="trait-proof"><b>60%</b> ahead of roadmap with <b>zero</b> P0/P1 incidents across every market launch.</div>
-      </article>
-      <article class="trait t-plum fu">
-        <div class="trait-head">
-          <div class="pillar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14.5 14.6c.8-.4 1.6-.6 2.5-.6 2.8 0 4 2.2 4 5"/></svg></div>
-          <h3>Leadership through influence</h3>
-        </div>
-        <p class="trait-thesis">I get people moving together, often across teams I don't manage, by being clear, trusted, and relentlessly organized.</p>
-        <ul class="trait-list">
-          <li>One source of truth, so teams debate decisions, not whose numbers are right.</li>
-          <li>Standing forums with one decision each, and blockers that leave with an owner and a date.</li>
-          <li>Trust earned by closing every loop, so commitments hold without escalation.</li>
-        </ul>
-        <div class="trait-proof"><b>90%</b> sustained adoption after handoff, and <b>six</b> business units aligned on shared systems at YETI.</div>
-      </article>
+    <p class="eyebrow fu">What I believe</p>
+    <div class="beliefs">
+      <p class="belief fu">Most program delays are <em>unresolved decisions.</em></p>
+      <p class="belief fu">Launches don't fail in the build. <em>They fail at the handoffs.</em></p>
+      <p class="belief fu">Speed comes from discipline, <em>not from skipping it.</em></p>
+      <p class="belief fu">Technology assembles the facts. <em>People own the judgment.</em></p>
     </div>
   </div>
 </section>
 
 <!-- WORK -->
-<section class="section" id="work">
+<section class="section section-alt" id="work">
   <div class="wrap">
     <p class="eyebrow fu">Selected work</p>
-    <h2 class="h2 fu">Five programs.<br><span class="muted">Full ownership, measured results.</span></h2>
-    <p class="intro fu">Each case study frames the business problem, the scope I owned, the decisions I made and what they cost, results against a baseline, and what I'd do differently.</p>
+    <h2 class="h2 fu">I start from the business goal<br><span class="muted">and build backward.</span></h2>
+    <p class="intro fu">Five programs. In each one, the decision that mattered, what it cost, and what it delivered.</p>
 
     <a href="aggregation.html" class="card card-feature t-sage fu">
       <div class="card-feature-copy">
         <div class="card-meta">Flagship · Recyclops · 2021–2023</div>
         <h3 class="card-title">From concept to national scale in nine months.</h3>
-        <div class="owned"><span>I owned</span> Product, platform, integrations, data, and launch, end to end, leading a team of project managers</div>
-        <p class="card-desc">I led new product introduction on a new gig-aggregation platform and owned every layer: the platform rebuild plan, API data flows and reconciliation (specified with Engineering, partly built hands-on), the data model, and the go/no-go decision for every market.</p>
+        <p class="card-decision"><span>The call</span>A platform rebuild and a national expansion were competing for the same engineers. I made them one program, with one plan, one release schedule, and go/no-go on every market.</p>
+        <div class="owned"><span>I owned</span> Product, platform, integrations, data, and launch, leading a team of project managers</div>
         <span class="link">Read the case study <span aria-hidden="true">›</span></span>
       </div>
       <div class="card-feature-stats">
@@ -213,32 +125,28 @@
       <a href="enterprise-platform.html" class="card t-blue fu">
         <div class="card-meta">Platform delivery · KT Impact · 2023–2024</div>
         <h3 class="card-title">Enterprise platform, build to production.</h3>
-        <div class="owned"><span>I owned</span> Delivery, budget, vendors, and roadmap</div>
-        <p class="card-desc">Took a new commercial EV platform, matching freight lanes with charging availability, from development to enterprise production. Standardized the integration path across telematics, routing, and charging feeds so every new account launched faster.</p>
+        <p class="card-decision"><span>The call</span>Stop taking customers live until the integrations were standardized. A few weeks' delay bought a repeatable path for every account after.</p>
         <ul class="results"><li><b>−35%</b> time-to-launch</li><li><b>10+</b> enterprise accounts live</li><li><b>8.5% → 6.6%</b> downtime</li></ul>
         <span class="link">Read the case study <span aria-hidden="true">›</span></span>
       </a>
       <a href="ai-automation.html" class="card t-plum fu">
         <div class="card-meta">Delivery systems + AI automation · 2024–2026</div>
         <h3 class="card-title">Delivery systems and AI automation.</h3>
-        <div class="owned"><span>I owned</span> Delivery governance across 15–20 concurrent initiatives, and the AI and integration builds</div>
-        <p class="card-desc">Brought portfolio discipline to Series A–C companies and led the builds that connected their operations: platform integrations and automation recipes, data flowing from spreadsheets into live dashboards, parsing, AI-assisted documentation, and predictive models. Formalized C-suite decision rights and replaced 12 report sources with one executive dashboard.</p>
+        <p class="card-decision"><span>The call</span>Automate the assembly, keep the judgment. Platforms, recipes, and dashboards connected end to end, with a person accountable for every update.</p>
         <ul class="results"><li><b>−50%</b> reporting effort</li><li><b>90%</b> sustained adoption</li><li><b>25–30%</b> shorter planning cycles</li></ul>
         <span class="link">Read the case study <span aria-hidden="true">›</span></span>
       </a>
       <a href="revenue-systems.html" class="card t-clay fu">
         <div class="card-meta">Enterprise systems · YETI · 2020–2021</div>
         <h3 class="card-title">Revenue systems, CPQ to forecast.</h3>
-        <div class="owned"><span>I owned</span> Requirements, delivery, and data reconciliation</div>
-        <p class="card-desc">Overhauled Salesforce CPQ for wholesale and direct-to-consumer to speed quote-to-cash and curb revenue leakage, then architected the Salesforce/SAP-to-Tableau pipeline that resolved conflicting revenue records across six business units.</p>
+        <p class="card-decision"><span>The call</span>Fix reconciliation before reporting. Until Salesforce and SAP agreed on revenue, no dashboard could be trusted.</p>
         <ul class="results"><li><b>25%</b> faster quote-to-cash</li><li><b>78% → 91%</b> forecast accuracy</li><li><b>6</b> business units aligned</li></ul>
         <span class="link">Read the case study <span aria-hidden="true">›</span></span>
       </a>
       <a href="transformation.html" class="card t-sand fu">
         <div class="card-meta">Transformation · FIFCO USA · 2010–2018</div>
         <h3 class="card-title">Digital transformation, legacy to CMS/CRM.</h3>
-        <div class="owned"><span>I owned</span> The program as Product Owner, with P&amp;L authority</div>
-        <p class="card-desc">Built the business case, won executive approval, and led a multiyear, phased migration of retail and distributor channels to CMS/CRM. As Product Owner, cut underperforming initiatives to protect margin.</p>
+        <p class="card-decision"><span>The call</span>Migrate one channel at a time, and cut what underperformed. As Product Owner, I protected margin over momentum.</p>
         <ul class="results"><li><b>+28%</b> e-commerce revenue</li><li><b>OKR-driven</b> targets exceeded</li><li><b>3</b> functions on shared systems</li></ul>
         <span class="link">Read the case study <span aria-hidden="true">›</span></span>
       </a>
@@ -246,102 +154,87 @@
   </div>
 </section>
 
-<!-- OPERATING MODEL -->
-<section class="section section-alt" id="principles">
+<!-- APPROACH (merged) -->
+<section class="section" id="approach">
   <div class="wrap">
-    <p class="eyebrow fu">Operating model</p>
-    <h2 class="h2 fu">Systems thinking,<br><span class="muted">turned into process.</span></h2>
-    <p class="intro fu">I treat every program as a system: map it, find the binding constraint, design the mechanism that removes it, and measure the result. Then I institutionalize it, so the capability stays with the organization after I hand off.</p>
-    <div class="principles">
-      <a class="principle t-blue fu" href="enterprise-platform.html">
-        <div class="principle-num">01</div>
-        <h3>Contracts before code.</h3>
-        <p>I paused new go-lives to define API contracts and schemas for three external data feeds. Every account after reused the same path.</p>
-        <div class="principle-stat"><b>−35%</b> time-to-launch</div>
-      </a>
-      <a class="principle t-sage fu" href="aggregation.html">
-        <div class="principle-num">02</div>
-        <h3>Gates, not heroics.</h3>
-        <p>Every market passed four readiness gates, each with one accountable owner. Launches fail at the handoffs, so I engineered the handoffs.</p>
-        <div class="principle-stat"><b>0</b> P0/P1 across 25+ markets</div>
-      </a>
-      <a class="principle t-clay fu" href="enterprise-platform.html">
-        <div class="principle-num">03</div>
-        <h3>Rank by customer impact.</h3>
-        <p>One weekly cross-team triage, ranked by what customers felt, replaced each team triaging its own issues.</p>
-        <div class="principle-stat"><b>8.5% → 6.6%</b> downtime</div>
-      </a>
-      <a class="principle t-plum fu" href="ai-automation.html">
-        <div class="principle-num">04</div>
-        <h3>Automate assembly, keep judgment.</h3>
-        <p>An LLM drafts status reports from structured fields; a PM reviews and publishes. Every update keeps an accountable author.</p>
-        <div class="principle-stat"><b>−50%</b> reporting effort</div>
-      </a>
+    <p class="eyebrow fu">Approach</p>
+    <h2 class="h2 fu">I operate at both levels.<br><span class="muted">From the executive room to the dependency map.</span></h2>
+    <div class="lead6">
+      <article class="l6 t-sage fu"><h3>Systems thinking</h3><p>Every program is a system. I find the binding constraint and remove it.</p><div class="l6-proof">Rebuild and national expansion run as one program</div></article>
+      <article class="l6 t-blue fu"><h3>Strategy</h3><p>I tie every decision to business value, and make the trade-offs others defer.</p><div class="l6-proof">Expansion model originated · C-suite decision rights</div></article>
+      <article class="l6 t-clay fu"><h3>Technology</h3><p>I lead engineering decisions, not just track them, and build parts hands-on.</p><div class="l6-proof">5 systems integrated · forecast 78% → 91%</div></article>
+      <article class="l6 t-sand fu"><h3>Ownership</h3><p>One accountable owner, including for the outcomes I don't directly control.</p><div class="l6-proof">Go/no-go on 25+ launches · team of PMs · P&amp;L</div></article>
+      <article class="l6 t-plum fu"><h3>Execution &amp; delivery</h3><p>Fast, without skipping owners, dates, risks, dependencies, or follow-up.</p><div class="l6-proof">60% ahead of roadmap · zero P0/P1</div></article>
+      <article class="l6 t-blue fu"><h3>Communication &amp; influence</h3><p>Teams I don't manage move together because the plan is clear and every loop gets closed.</p><div class="l6-proof">90% sustained adoption · 6 business units aligned</div></article>
     </div>
-    <a href="pmo.html" class="link link-lg fu">See the full operating model <span aria-hidden="true">›</span></a>
   </div>
 </section>
 
-<!-- CAPABILITIES -->
-<section class="section" id="capabilities">
+<!-- HOW I COMMUNICATE -->
+<section class="section section-alt" id="communicate">
+  <div class="wrap comm-grid">
+    <div>
+      <p class="eyebrow fu">How I communicate</p>
+      <h2 class="h2 fu">One page.<br><span class="muted">One decision.</span></h2>
+      <p class="intro fu">Leaders don't need more status. They need the decision, the options, and what it costs to wait. This is the shape of every brief I send.</p>
+      <ul class="comm-points fu">
+        <li><b>Lead with the ask.</b> The decision and the date it's needed come first.</li>
+        <li><b>Show the trade-off.</b> Options side by side, with my recommendation and its cost.</li>
+        <li><b>Name the owner.</b> Every risk has a person and a date next to it.</li>
+      </ul>
+    </div>
+    <article class="memo fu" aria-label="Example decision brief">
+      <div class="memo-head"><span class="memo-tag">Decision brief</span><span class="memo-meta">Enterprise platform · Week 14</span></div>
+      <div class="memo-row"><div class="memo-k">Status</div><div class="memo-v"><span class="rag amber"></span>Amber. Go-lives are slipping: each enterprise account needs a custom integration.</div></div>
+      <div class="memo-row"><div class="memo-k">Decision needed</div><div class="memo-v"><b>Pause new go-lives for a few weeks to standardize API contracts?</b> Needed by Friday.</div></div>
+      <div class="memo-row"><div class="memo-k">Options</div><div class="memo-v">
+        <div class="opt"><b>A.</b> Keep launching case by case. No delay now; cost grows with every account.</div>
+        <div class="opt rec"><b>B. Recommended.</b> Contracts first, go-lives sequenced right behind. A few weeks now; one repeatable path after.</div>
+      </div></div>
+      <div class="memo-row"><div class="memo-k">Risks</div><div class="memo-v">Two customer conversations need resetting · <i>Owner: Account lead, by Wed</i></div></div>
+      <div class="memo-row"><div class="memo-k">Next two weeks</div><div class="memo-v">Contracts for telematics, routing, and charging feeds signed off with Engineering.</div></div>
+      <div class="memo-foot">Illustrative reconstruction of a real decision. Outcome: time-to-launch down 35%.</div>
+    </article>
+  </div>
+</section>
+
+<!-- FIRST 90 DAYS -->
+<section class="section ninety-sec">
   <div class="wrap">
-    <p class="eyebrow fu">Capabilities</p>
-    <h2 class="h2 fu">Strategic altitude.<br><span class="muted">Technical depth.</span></h2>
-    <div class="caps fu">
-      <div class="cap">
-        <h3>Strategy &amp; ownership</h3>
-        <ul>
-          <li>Single-point program accountability</li>
-          <li>Business cases, roadmaps &amp; portfolio sequencing</li>
-          <li>C-suite governance &amp; decision rights</li>
-          <li>Budget, vendor &amp; capacity ownership</li>
-          <li>People management: leading project-manager teams</li>
-          <li>P&amp;L accountability</li>
-          <li>Organizational change &amp; adoption</li>
-        </ul>
-      </div>
-      <div class="cap">
-        <h3>Systems &amp; technology</h3>
-        <ul>
-          <li>API contracts, data schemas &amp; object models</li>
-          <li>Field mappings, sync &amp; validation rules</li>
-          <li>Integration requirements &amp; testing</li>
-          <li>Data governance, data quality &amp; reconciliation</li>
-          <li>Reporting pipelines &amp; dashboards</li>
-          <li>AI automation, recipes, parsing &amp; predictive models</li>
-          <li>AI-assisted process documentation</li>
-          <li>Incident triage &amp; SLA thresholds</li>
-        </ul>
-      </div>
-      <div class="cap">
-        <h3>Execution &amp; delivery</h3>
-        <ul>
-          <li>Launch governance &amp; readiness gates</li>
-          <li>Go/no-go ownership</li>
-          <li>Dependency &amp; critical-path management</li>
-          <li>Release cadence &amp; cutover planning</li>
-          <li>Hypercare &amp; handoff</li>
-          <li>Agile, Scrum, Kanban, Waterfall</li>
-        </ul>
-      </div>
+    <p class="eyebrow fu">If you hire me</p>
+    <h2 class="h2 fu">The first 90 days.</h2>
+    <div class="ninety">
+      <div class="n90 t-sage fu"><div class="n90-when">Days 1–30</div><h3>Listen and map</h3><p>Meet every team and stakeholder. Map the portfolio: priorities, owners, dependencies, and the decisions holding work up.</p></div>
+      <div class="n90 t-blue fu"><div class="n90-when">Days 31–60</div><h3>Find the constraint</h3><p>Name the one thing slowing delivery most. Agree decision rights and a single source of truth with leadership.</p></div>
+      <div class="n90 t-clay fu"><div class="n90-when">Days 61–90</div><h3>Install the rhythm</h3><p>Stand up the operating cadence: intake, triage, readiness gates. Deliver a first visible win the teams can feel.</p></div>
     </div>
-    <div class="tools fu">
-      <span class="tools-lbl">Tools</span>
-      <span class="chip">Salesforce</span><span class="chip">SAP</span><span class="chip">Tableau</span><span class="chip">Jira</span><span class="chip">Confluence</span><span class="chip">Monday.com</span><span class="chip">Smartsheet</span><span class="chip">Microsoft Project</span><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">GitHub</span>
-    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL (placeholder for preview) -->
+<section class="section section-alt quote-sec">
+  <div class="wrap">
+    <figure class="quote fu">
+      <blockquote>“A real quote from a former executive or engineering lead goes here: one sentence about what it was like to work with you.”</blockquote>
+      <figcaption><b>Name</b> · Title, Company <span class="ph">Placeholder: needs a real quote</span></figcaption>
+    </figure>
   </div>
 </section>
 
 <!-- ABOUT -->
-<section class="section section-alt" id="about">
+<section class="section" id="about">
   <div class="wrap about-grid">
     <div>
       <p class="eyebrow fu">About</p>
       <h2 class="h2 fu">Program leader.<br><span class="muted">Systems thinker.</span></h2>
       <div class="about-text fu">
-        <p>Complex programs succeed or fail on alignment: between systems that must exchange data, and between leaders who must commit to the same version of the truth. For fourteen years I've built that alignment, and the operating structure that lets an organization execute on it at scale.</p>
-        <p>My work sits where platform engineering, enterprise systems, and operations meet. I led a commercial platform from development into enterprise production. I took ReDyper from concept to 25+ markets in nine months with zero P0/P1 incidents, leading a team of project managers and accountable for everything from the API layer to frontline operations. I led the rebuild of revenue systems across Salesforce and SAP that lifted forecast accuracy from 78% to 91%. And I've run delivery governance for Series A–C companies carrying 15–20 initiatives at once.</p>
-        <p>My operating principle: let technology assemble the facts, and keep people accountable for the judgment. I'm pursuing Senior Technical Program Manager and Senior Program Manager roles leading platform, infrastructure, and enterprise-systems programs, where clarity under complexity is the job.</p>
+        <p>Complex programs succeed or fail on alignment: between systems that must exchange data, and between leaders who must commit to the same version of the truth. For fourteen years, building that alignment has been my job.</p>
+        <p>I've taken a commercial platform from development into enterprise production, a new service model from three markets to 25+ in nine months with zero P0/P1 incidents, and revenue systems across Salesforce and SAP from 78% to 91% forecast accuracy. As a consultant, I brought portfolio discipline and AI automation to Series A–C companies carrying 15–20 initiatives at once.</p>
+        <p>One conviction runs through all of it: technology should assemble the facts, and people should own the judgment.</p>
+      </div>
+      <div class="tools fu" style="margin-top:32px">
+        <span class="tools-lbl">Toolkit</span>
+        <span class="chip">Salesforce</span><span class="chip">SAP</span><span class="chip">Tableau</span><span class="chip">Jira</span><span class="chip">Confluence</span><span class="chip">Monday.com</span><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">GitHub</span>
       </div>
     </div>
     <div class="about-side fu">
@@ -368,7 +261,7 @@
 </section>
 
 <!-- CONTACT -->
-<section class="section contact" id="contact">
+<section class="section section-alt contact" id="contact">
   <div class="wrap contact-inner fu">
     <p class="eyebrow">Contact</p>
     <h2 class="contact-title">Let's talk about the program that has to land.</h2>
