@@ -1,0 +1,76 @@
+/* ── v2 additions: approach, beliefs, work "the call", drop-downs, communicate, 90 days ── */
+
+/* Beliefs */
+.beliefs-sec{padding:112px 0}
+.beliefs{display:grid;grid-template-columns:repeat(2,1fr);gap:48px 64px;margin-top:12px}
+.belief{font-size:clamp(26px,2.9vw,38px);line-height:1.15;font-weight:700;letter-spacing:-.035em;color:var(--ink);padding-top:22px;border-top:1px solid var(--line)}
+.belief em{font-style:normal;color:var(--faint)}
+
+/* Approach: six tight cards */
+.lead6{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:8px;align-items:start}
+.l6{background:#fff;border-radius:22px;padding:30px 28px 22px;display:flex;flex-direction:column;transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.l6:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.l6 h3{font-size:14px;font-weight:600;color:var(--acc-ink);margin-bottom:12px;letter-spacing:0}
+.l6-claim{font-size:22px;line-height:1.25;font-weight:600;letter-spacing:-.025em;color:var(--ink);margin-bottom:18px}
+.l6-proof{font-size:14px;color:var(--acc-ink);padding:12px 14px;border-radius:12px;background:var(--acc-tint);margin-bottom:8px}
+
+/* Drop-downs */
+.more{margin:4px 0 14px}
+.more summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ink);padding:8px 0;user-select:none}
+.more summary::-webkit-details-marker{display:none}
+.more summary::after{content:'';width:7px;height:7px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .35s var(--ease)}
+.more[open] summary::after{transform:rotate(-135deg) translateY(-1px)}
+.more summary:hover{color:var(--acc-ink,var(--ink))}
+.more summary:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:4px}
+.more-body{padding:6px 0 4px;animation:moreIn .45s var(--ease)}
+.more-body p{font-size:15.5px;line-height:1.6;color:var(--ink-2)}
+.more-tags{margin-top:12px;font-size:13px;font-weight:500;color:var(--faint)}
+.more-body .owned{margin-bottom:12px}
+@keyframes moreIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.card .more{margin-bottom:18px}
+.card .more-body .owned{background:#fff}
+.card:hover .more-body .owned{background:var(--acc-tint)}
+
+/* Work: "the call" */
+.card-decision{font-size:16px;line-height:1.55;color:var(--ink-2);margin-bottom:16px}
+.card-decision span{display:block;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--acc-ink,var(--faint));margin-bottom:4px}
+.card-feature .card-decision{font-size:18px;color:var(--ink)}
+.card .results{flex:0 0 auto;margin-bottom:12px}
+.card .link{margin-top:auto}
+.card-grid{align-items:start}
+
+/* How I communicate: the memo */
+.comm-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:64px;align-items:center}
+.comm-points li{font-size:16px;line-height:1.5;color:var(--ink-2);padding:12px 0;border-top:1px solid var(--line)}
+.comm-points li b{color:var(--ink)}
+.memo{background:#fff;border-radius:20px;padding:30px 32px 22px;box-shadow:0 2px 6px rgba(0,0,0,.04),0 24px 60px rgba(0,0,0,.08);font-size:15px}
+.memo-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:16px;border-bottom:2px solid var(--ink);margin-bottom:4px}
+.memo-tag{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.memo-meta{font-size:13px;color:var(--faint)}
+.memo-row{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line-soft)}
+.memo-k{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--faint);padding-top:2px}
+.memo-v{color:var(--ink-2);line-height:1.5}
+.memo-v b{color:var(--ink)}
+.memo-v i{font-style:normal;color:var(--plum-ink)}
+.rag{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;vertical-align:1px}
+.rag.amber{background:#c9a14a}
+.opt{padding:8px 12px;border-radius:10px;margin-bottom:6px;background:var(--bg-alt)}
+.opt.rec{background:var(--sage-tint);color:var(--ink)}
+.opt.rec b{color:var(--sage-ink)}
+.memo-foot{font-size:12px;color:var(--faint);padding-top:14px}
+
+/* First 90 days */
+.ninety{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.n90{border-top:3px solid var(--acc);padding-top:22px}
+.n90-when{font-size:13px;font-weight:600;color:var(--acc-ink);margin-bottom:10px}
+.n90 h3{font-size:24px;font-weight:700;letter-spacing:-.03em;margin-bottom:10px}
+.n90 p{font-size:16px;line-height:1.55;color:var(--ink-2)}
+
+/* Background rhythm fixes for the new order */
+#about .about-side{background:var(--bg-alt)}
+.footer{background:#fff}
+
+@media(max-width:1000px){.comm-grid{grid-template-columns:1fr;gap:40px}.lead6{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:860px){.beliefs,.ninety{grid-template-columns:1fr;gap:28px}}
+@media(max-width:640px){.lead6{grid-template-columns:1fr}.memo{padding:22px 20px 18px}.memo-row{grid-template-columns:1fr;gap:4px}}
+#about .about-side .chip{background:#fff}
