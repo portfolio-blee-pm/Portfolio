@@ -98,3 +98,37 @@
   .dg-march{animation:none}
   .dg .dg-node.ping rect{filter:none}
 }
+
+/* ── Case-study build-ins ── */
+.mx .mx-item{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease-out),transform .85s var(--ease-out),box-shadow .45s,background .3s;transition-delay:calc(var(--i,0) * 90ms + 80ms)}
+.mx.mx-in .mx-item{opacity:1;transform:none}
+.mx-in .mx-item{transition-delay:calc(var(--i,0) * 90ms + 80ms)}
+/* metric cards get a soft lift as they land */
+.hero-metrics.mx .hm{transform:translateY(18px) scale(.97)}
+.hero-metrics.mx-in .hm{transform:none}
+/* timeline: line draws down, dots pop */
+.timeline.mx .tl-item::after{transform:scaleY(0);transform-origin:top;transition:transform 1s var(--ease-out);transition-delay:calc(var(--i,0) * 160ms + 300ms)}
+.timeline.mx-in .tl-item::after{transform:scaleY(1)}
+.timeline.mx .tl-dot{transform:scale(0);transition:transform .6s cubic-bezier(.34,1.56,.64,1);transition-delay:calc(var(--i,0) * 160ms + 200ms)}
+.timeline.mx-in .tl-dot{transform:scale(1)}
+/* decision cards slide in */
+.mx-solo{opacity:0;transform:translateX(-14px);transition:opacity .8s var(--ease-out),transform .9s var(--ease-out)}
+.mx-solo.mx-in{opacity:1;transform:none}
+/* lessons: accent bar grows */
+.mx-bar{position:relative;border-left-color:transparent!important}
+.mx-bar::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;border-radius:3px;background:var(--acc,var(--ink));transform:scaleY(0);transform-origin:top;transition:transform .9s var(--ease-out) .15s}
+.mx-bar.mx-in::before{transform:scaleY(1)}
+.challenge-block.mx-bar::before{border-radius:0}
+/* glance + CTA: a soft light sweeps across once */
+.mx-sweep{position:relative;overflow:hidden}
+.mx-sweep::after{content:'';position:absolute;top:0;bottom:0;left:-40%;width:40%;pointer-events:none;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-12deg);opacity:0}
+.mx-sweep.mx-in::after{animation:sweep 1.4s var(--ease-out) .3s 1}
+@keyframes sweep{0%{left:-40%;opacity:1}100%{left:120%;opacity:1}}
+/* outcome bullets pulse once when they land */
+.outcome-list.mx-in .outcome-item::before{animation:dotPop .6s cubic-bezier(.34,1.56,.64,1) both;animation-delay:calc(var(--i,0) * 90ms + 200ms)}
+@keyframes dotPop{0%{transform:scale(0)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){
+  .mx .mx-item,.mx-solo{opacity:1!important;transform:none!important;transition:none!important}
+  .mx-bar::before,.timeline.mx .tl-item::after,.timeline.mx .tl-dot{transform:none!important}
+  .mx-sweep::after{display:none}
+}
