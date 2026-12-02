@@ -111,6 +111,36 @@
   onScroll();
 
 
+
+  /* ── Case-study components: staggered build-ins ── */
+  var mxGroups = [
+    ['.hero-metrics', '.hm'], ['.glance-grid', ':scope > *'], ['.role-box', '.role-row'],
+    ['.outcome-list', '.outcome-item'], ['.mech', '.pillar'], ['.timeline', '.tl-item'],
+    ['.three-col', ':scope > *'], ['.two-col', '.decision']
+  ];
+  var mxEls = [];
+  if (!reduce && 'IntersectionObserver' in window) {
+    mxGroups.forEach(function (pair) {
+      document.querySelectorAll(pair[0]).forEach(function (g) {
+        var items = g.querySelectorAll(pair[1]);
+        if (!items.length) return;
+        g.classList.add('mx');
+        items.forEach(function (it, i) { it.classList.add('mx-item'); it.style.setProperty('--i', i); });
+        mxEls.push(g);
+      });
+    });
+    document.querySelectorAll('.decision').forEach(function (d) {
+      if (d.closest('.mx')) return;
+      d.classList.add('mx', 'mx-solo'); mxEls.push(d);
+    });
+    document.querySelectorAll('.lesson, .challenge-block').forEach(function (l) { l.classList.add('mx', 'mx-bar'); mxEls.push(l); });
+    document.querySelectorAll('.glance, .cta-section').forEach(function (g) { g.classList.add('mx', 'mx-sweep'); mxEls.push(g); });
+    var mxo = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('mx-in'); mxo.unobserve(e.target); } });
+    }, { threshold: 0.18, rootMargin: '0px 0px -40px 0px' });
+    mxEls.forEach(function (el) { mxo.observe(el); });
+  }
+
   /* ── Diagrams: nodes rise in, connectors draw, then data gently flows ── */
   var SVGNS = 'http://www.w3.org/2000/svg';
   function prepDiagram(svg) {
