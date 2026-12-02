@@ -104,3 +104,8 @@
 /* Hero title line: larger */
 .hero .eyebrow{font-size:clamp(17px,1.55vw,21px);font-weight:600;color:var(--muted);letter-spacing:-.01em;margin-bottom:18px}
 .profile-role{font-size:15px}
+/* Name → thesis → stats as one opening */
+.hero{padding-bottom:72px}
+.thesis-band{padding:96px 0 104px;border-top:none;background:linear-gradient(180deg,#fff 0%,#fff 100%)}
+.thesis-band .stats{margin-top:72px}
+@media(max-width:640px){.hero{padding-bottom:48px}.thesis-band{padding:64px 0 80px}.thesis-band .stats{margin-top:48px}}
