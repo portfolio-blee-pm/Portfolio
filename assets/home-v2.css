@@ -86,3 +86,7 @@
 .focus-chip{font-size:13px;font-weight:600;padding:6px 14px;border-radius:980px;background:var(--acc-tint);color:var(--acc-ink)}
 .profile-list dd{font-size:13.5px}
 @media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.hero-thesis-2{margin-bottom:18px}
+.hero-lede2{font-size:clamp(19px,1.9vw,23px);line-height:1.3;font-weight:600;letter-spacing:-.02em;color:var(--ink);max-width:640px;margin-bottom:14px}
+.hero-sub{margin-bottom:32px}
+.profile-list>div{grid-template-columns:98px 1fr}
