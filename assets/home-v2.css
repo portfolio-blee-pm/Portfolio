@@ -101,3 +101,6 @@
 .thesis-line2 b{color:var(--ink);font-weight:700}
 @media(max-width:640px){.thesis-band{padding:80px 0 88px}}
 @media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:48px}}
+/* Hero title line: larger */
+.hero .eyebrow{font-size:clamp(17px,1.55vw,21px);font-weight:600;color:var(--muted);letter-spacing:-.01em;margin-bottom:18px}
+.profile-role{font-size:15px}
