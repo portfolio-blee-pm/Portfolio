@@ -109,3 +109,13 @@
 .thesis-band{padding:96px 0 104px;border-top:none;background:linear-gradient(180deg,#fff 0%,#fff 100%)}
 .thesis-band .stats{margin-top:72px}
 @media(max-width:640px){.hero{padding-bottom:48px}.thesis-band{padding:64px 0 80px}.thesis-band .stats{margin-top:48px}}
+/* Thesis: secondary to the name, sits right under the hero */
+.hero{padding-bottom:40px}
+.thesis-band{padding:8px 0 96px}
+.thesis-card{border-top:1px solid var(--line);padding-top:40px;display:grid;grid-template-columns:180px minmax(0,1fr);column-gap:40px;align-items:start}
+.thesis-kicker{font-size:14px;font-weight:600;color:var(--faint);padding-top:10px;grid-row:span 2}
+.thesis-line{font-size:clamp(28px,3vw,42px);line-height:1.1;font-weight:700;letter-spacing:-.035em;color:var(--ink);max-width:none;margin-bottom:12px}
+.thesis-line2{font-size:clamp(18px,1.7vw,23px);line-height:1.4;font-weight:500;letter-spacing:-.018em;color:var(--muted);max-width:760px}
+.thesis-band .stats{margin-top:56px}
+@media(max-width:860px){.thesis-card{grid-template-columns:1fr}.thesis-kicker{padding-top:0;margin-bottom:10px;grid-row:auto}}
+@media(max-width:640px){.thesis-band{padding:0 0 72px}.thesis-card{padding-top:32px}}
