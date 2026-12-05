@@ -136,3 +136,5 @@
 .role-metric b{color:var(--ink)}
 @media(max-width:1000px){.roles{grid-template-columns:1fr}}
 .role-top{min-height:84px}@media(max-width:1000px){.role-top{min-height:0}}
+/* larger profile photo */
+.profile-photo{width:164px;height:164px;object-position:center;margin-bottom:20px}
