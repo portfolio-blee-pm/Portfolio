@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="assets/case.css?v=8"/>
+<link rel="stylesheet" href="assets/case.css?v=10"/>
 <link rel="stylesheet" href="assets/motion.css?v=6"/>
 <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -61,50 +61,68 @@
 <section class="section fi">
   <div class="container">
     <div class="section-label">Artifact</div>
-    <h2 class="section-title">One owner across the full stack</h2><p class="body-text">The six layers this program covered. Most organizations split these across several owners. I ran them under one plan, which kept the product, the platform, and the launches in sync.</p><figure class="artifact stack-fig">
+    <h2 class="section-title">One owner across the full stack</h2><p class="body-text">The six layers this program covered, and how each one fed the next. Most organizations split these across several owners. I ran them as one system under one plan, which kept the product, the platform, and the launches in sync.</p><figure class="artifact stack-fig">
 <div class="stack-scroll"><div class="stack">
 <div class="layers">
-<div class="layer"><div class="mini"><div class="mini-cap">A new service</div><div class="mini-row"><span class="node">Curbside</span><span class="node">Businesses</span></div><div class="mini-link" aria-hidden="true"></div><span class="node you">You · requirements</span></div>
+<div class="layer"><div class="mini"><div class="mini-cap">A new service</div><div class="mini-row"><span class="node">Curbside</span><span class="node">Businesses</span></div><div class="mini-link" aria-hidden="true"></div><span class="node you">You · set readiness criteria</span></div>
 <div class="layer-head"><span>Layer 1</span>Product</div>
-<div class="cell work"><span class="cell-k">The work</span>ReDyper service model for curbside and businesses: requirements, configuration, readiness criteria.</div>
-<div class="cell call"><span class="cell-k">My call</span>Define readiness before anything launches.</div>
-<div class="cell res"><span class="cell-k">Result</span>Concept to 25+ markets</div>
+<div class="cell why"><span class="cell-k">Why it mattered</span>A new service model had to exist before any market could launch.</div>
+<div class="cell work"><span class="cell-k">The work</span>ReDyper service configuration for curbside and businesses: requirements, configuration, readiness criteria.</div>
+<div class="cell tags"><span class="cell-k">Interfaces</span><div class="tag-row"><span class="tag">Requirements</span><span class="tag">Readiness criteria</span><span class="tag">Service config</span></div></div>
+<div class="cell trade"><span class="cell-k">The trade-off</span>Slower start for the first markets, so none launched without agreed criteria.</div>
+<div class="cell feed"><span class="cell-k"><span class="feed-ico" aria-hidden="true">→</span> To Platform</span>Requirements set the rebuild scope</div>
+<div class="cell res"><span class="cell-k">Result</span>Originated the expansion model</div>
 </div>
-<div class="layer"><div class="mini"><div class="mini-cap">A live rebuild</div><div class="mini-row"><span class="node">Rebuild</span><span class="node">Expansion</span></div><div class="mini-link" aria-hidden="true"></div><span class="node you">You · one plan</span></div>
+<div class="layer"><div class="mini"><div class="mini-cap">A live rebuild</div><div class="mini-row"><span class="node">Rebuild</span><span class="node">Expansion</span></div><div class="mini-link" aria-hidden="true"></div><span class="node you">You · sequenced releases</span></div>
 <div class="layer-head"><span>Layer 2</span>Platform</div>
-<div class="cell work"><span class="cell-k">The work</span>Gig-aggregation platform rebuild, with driver and partner supply, while markets stayed live.</div>
-<div class="cell call"><span class="cell-k">My call</span>One delivery plan, not two competing programs.</div>
-<div class="cell res"><span class="cell-k">Result</span>Expansion never waited on the rebuild</div>
+<div class="cell why"><span class="cell-k">Why it mattered</span>The rebuild and the expansion were competing for the same engineers.</div>
+<div class="cell work"><span class="cell-k">The work</span>Gig-aggregation platform rebuilt under live markets, with driver and partner supply.</div>
+<div class="cell tags"><span class="cell-k">Interfaces</span><div class="tag-row"><span class="tag">Scrum + Kanban</span><span class="tag">Waterfall releases</span><span class="tag">Release sequencing</span></div></div>
+<div class="cell trade"><span class="cell-k">The trade-off</span>Took on weekly planning overhead and hard backlog calls, so expansion never waited on the rebuild.</div>
+<div class="cell feed"><span class="cell-k"><span class="feed-ico" aria-hidden="true">→</span> To Integration</span>Each release defines the integration points</div>
+<div class="cell res"><span class="cell-k">Result</span>Rebuild shipped under live markets</div>
 </div>
-<div class="layer"><div class="mini"><div class="mini-cap">Five tools</div><div class="mini-row"><span class="node">Monday</span><span class="node">Jira</span></div><div class="mini-row"><span class="node">Slack</span><span class="node">Stripe</span></div><div class="mini-link" aria-hidden="true"></div><span class="node you">You · system of record</span></div>
+<div class="layer"><div class="mini"><div class="mini-cap">Five tools</div><div class="mini-row"><span class="node">Monday</span><span class="node">Jira</span></div><div class="mini-row"><span class="node">Slack</span><span class="node">Stripe</span></div><div class="mini-link" aria-hidden="true"></div><span class="node you">You · defined system of record</span></div>
 <div class="layer-head"><span>Layer 3</span>Integration</div>
-<div class="cell work"><span class="cell-k">The work</span>APIs across Monday.com, Jira, Slack, Stripe, and partner systems.</div>
-<div class="cell call"><span class="cell-k">My call</span>Integrate, don't build: one system of record per field.</div>
+<div class="cell why"><span class="cell-k">Why it mattered</span>Launch, dispatch, and billing data sat in five tools with no system of record.</div>
+<div class="cell work"><span class="cell-k">The work</span>API data flows and webhook integrations across Monday.com, Jira, Slack, Stripe, and partner systems, partly built hands-on.</div>
+<div class="cell tags"><span class="cell-k">Interfaces</span><div class="tag-row"><span class="tag">Webhooks</span><span class="tag">APIs</span><span class="tag">1 system of record per field</span></div></div>
+<div class="cell trade"><span class="cell-k">The trade-off</span>Accepted vendor API limits instead of building custom, so Engineering stayed on the core platform.</div>
+<div class="cell feed"><span class="cell-k"><span class="feed-ico" aria-hidden="true">→</span> To Data</span>APIs feed the shared data model</div>
 <div class="cell res"><span class="cell-k">Result</span>5 systems integrated through APIs</div>
 </div>
-<div class="layer"><div class="mini"><div class="mini-cap">Many sources</div><div class="mini-row"><span class="node">Routing</span><span class="node">Geofence</span><span class="node">Partner</span></div><div class="mini-link" aria-hidden="true"></div><span class="node you">You · schemas</span></div>
+<div class="layer"><div class="mini"><div class="mini-cap">Many sources</div><div class="mini-row"><span class="node">Routing</span><span class="node">Geofence</span></div><div class="mini-row"><span class="node">Partner</span></div><div class="mini-link" aria-hidden="true"></div><span class="node you">You · governed schemas</span></div>
 <div class="layer-head"><span>Layer 4</span>Data</div>
-<div class="cell work"><span class="cell-k">The work</span>Schemas, reconciliation rules, and routing, geofence, and partner ingestion.</div>
-<div class="cell call"><span class="cell-k">My call</span>Shared definitions every market uses.</div>
+<div class="cell why"><span class="cell-k">Why it mattered</span>Every new market multiplied the ways systems could disagree.</div>
+<div class="cell work"><span class="cell-k">The work</span>Shared schema definitions, reconciliation rules, and data scripts turning routing, geofence, and partner data into exec dashboards.</div>
+<div class="cell tags"><span class="cell-k">Interfaces</span><div class="tag-row"><span class="tag">Schemas</span><span class="tag">Reconciliation rules</span><span class="tag">Data scripts</span></div></div>
+<div class="cell trade"><span class="cell-k">The trade-off</span>Agreed definitions before scale, not after, so every market reported the same way.</div>
+<div class="cell feed"><span class="cell-k"><span class="feed-ico" aria-hidden="true">→</span> To Operations</span>Clean data drives gates and capacity models</div>
 <div class="cell res"><span class="cell-k">Result</span>Systems kept agreeing as markets grew</div>
 </div>
-<div class="layer"><div class="mini"><div class="mini-cap">Every market</div><div class="mini-row"><span class="node">Gate</span><span class="node">Gate</span><span class="node">Gate</span></div><div class="mini-link" aria-hidden="true"></div><span class="node you">You · readiness gates</span></div>
+<div class="layer"><div class="mini"><div class="mini-cap">Every market</div><div class="mini-row"><span class="node">Gate</span><span class="node">Gate</span><span class="node">Gate</span></div><div class="mini-link" aria-hidden="true"></div><span class="node you">You · built launch gates</span></div>
 <div class="layer-head"><span>Layer 5</span>Operations</div>
-<div class="cell work"><span class="cell-k">The work</span>Launch framework, readiness gates, and capacity and scenario models.</div>
-<div class="cell call"><span class="cell-k">My call</span>Framework and gates first, then scale.</div>
-<div class="cell res"><span class="cell-k">Result</span>Time-to-launch halved; parallel launches</div>
+<div class="cell why"><span class="cell-k">Why it mattered</span>Without a repeatable sequence, every launch started from scratch.</div>
+<div class="cell work"><span class="cell-k">The work</span>Launch framework with market sequencing, dependency maps, critical paths, readiness gates, and named owners; capacity and scenario models across 25 markets.</div>
+<div class="cell tags"><span class="cell-k">Interfaces</span><div class="tag-row"><span class="tag">Dependency maps</span><span class="tag">Critical paths</span><span class="tag">Readiness gates</span></div></div>
+<div class="cell trade"><span class="cell-k">The trade-off</span>First markets moved slower; every launch after reused the same gates and ran in parallel.</div>
+<div class="cell feed"><span class="cell-k"><span class="feed-ico" aria-hidden="true">→</span> To Leadership</span>Gate status feeds the go/no-go</div>
+<div class="cell res"><span class="cell-k">Result</span>Time-to-launch halved · −18% cost, payback < 4 months</div>
 </div>
-<div class="layer"><div class="mini"><div class="mini-cap">The exec team</div><div class="mini-row"><span class="node">Exec dashboards</span></div><div class="mini-link" aria-hidden="true"></div><span class="node you">You · go/no-go</span></div>
+<div class="layer"><div class="mini"><div class="mini-cap">The exec team</div><div class="mini-row"><span class="node">Exec dashboards</span></div><div class="mini-link" aria-hidden="true"></div><span class="node you">You · held go/no-go</span></div>
 <div class="layer-head"><span>Layer 6</span>Leadership</div>
-<div class="cell work"><span class="cell-k">The work</span>Executive dashboards, market sequencing, and the go/no-go on every launch.</div>
-<div class="cell call"><span class="cell-k">My call</span>Go/no-go held at the program level.</div>
-<div class="cell res"><span class="cell-k">Result</span>25+ markets in 9 months, 60% ahead</div>
+<div class="cell why"><span class="cell-k">Why it mattered</span>Executives needed one view to sequence markets and commit resources.</div>
+<div class="cell work"><span class="cell-k">The work</span>Executive dashboards, market sequencing, and the go/no-go decision on every launch.</div>
+<div class="cell tags"><span class="cell-k">Interfaces</span><div class="tag-row"><span class="tag">Exec dashboards</span><span class="tag">Standing forums</span><span class="tag">Go/no-go</span></div></div>
+<div class="cell trade"><span class="cell-k">The trade-off</span>Kept go/no-go at the program level, not with each market, so no market launched with an unowned risk.</div>
+<div class="cell feed loop"><span class="cell-k"><span class="feed-ico loop" aria-hidden="true">↺</span> Back to Product</span>Launch results re-sequence the next markets</div>
+<div class="cell res"><span class="cell-k">Result</span>25+ markets in 9 months, 60% ahead of roadmap</div>
 </div>
 </div>
-<div class="owned-bar"><b>Owned end to end</b><span>One plan · one release schedule · one accountable owner · zero P0/P1 incidents</span></div>
-</div></div>
-<p class="stack-hint" aria-hidden="true">Swipe to see all six layers →</p>
-<figcaption>The layers reflect the actual program scope; descriptions are summarized.</figcaption></figure>
+<div class="flow-line" aria-hidden="true"><span>Product</span><i></i><span>Platform</span><i></i><span>Integration</span><i></i><span>Data</span><i></i><span>Operations</span><i></i><span>Leadership</span><b>↺ back to Product</b></div>
+<div class="owned-bar"><b>Owned end to end</b><span>One plan · one release schedule · go/no-go on every market · zero P0/P1 incidents</span></div>
+</div></div><p class="stack-hint" aria-hidden="true">Swipe to see all six layers →</p>
+<figcaption>Each layer fed the next, and launch results looped back into market sequencing. Layers reflect the actual program scope; descriptions are summarized.</figcaption></figure>
   </div>
 </section>
 

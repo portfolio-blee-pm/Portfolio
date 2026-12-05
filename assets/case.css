@@ -234,3 +234,29 @@ html{scroll-padding-top:64px}
 .mini,.cell.work,.cell.call,.cell.res{min-height:0}
 .cell{display:flex;flex-direction:column;justify-content:center}
 .cell.work{justify-content:flex-start}
+
+/* stack v2: 8 aligned rows + connections */
+.layers{grid-template-rows:repeat(8,auto)}
+.layer{grid-row:span 8}
+.stack{min-width:1000px}
+.cell.why{background:var(--acc-tint);color:var(--ink);font-weight:500;font-size:12.5px}
+.cell.why .cell-k{color:var(--acc-ink)}
+.cell.work{background:#fff}
+.cell.call,.cell.trade{background:#fff;border:1px solid var(--line-soft);font-weight:600;font-size:12.5px}
+.cell.trade .cell-k{color:var(--ink)}
+.cell.tags{background:#fff;padding:10px 8px}
+.tag-row{display:flex;flex-wrap:wrap;justify-content:center;gap:4px}
+.tag{font-size:10.5px;font-weight:600;padding:4px 7px;border-radius:6px;background:var(--ink);color:#fff;white-space:nowrap}
+.cell.feed{background:transparent;border:1px dashed var(--line);font-size:12px;color:var(--ink-2)}
+.cell.feed .cell-k{color:var(--ink)}
+.feed-ico{display:inline-block;font-size:13px;color:var(--acc-ink);animation:feedNudge 1.8s ease-in-out infinite}
+.feed-ico.loop{animation:feedSpin 3s linear infinite}
+@keyframes feedNudge{0%,100%{transform:translateX(0)}50%{transform:translateX(3px)}}
+@keyframes feedSpin{to{transform:rotate(-360deg)}}
+.cell.feed.loop{border-color:var(--acc)}
+.flow-line{display:flex;align-items:center;gap:8px;margin-top:12px;padding:12px 16px;border-radius:12px;background:#fff;border:1px solid var(--line-soft);font-size:12px;font-weight:600;color:var(--ink);flex-wrap:nowrap;overflow:hidden}
+.flow-line i{flex:1;height:2px;min-width:16px;background:linear-gradient(90deg,var(--line) 0 50%,transparent 50%) 0 0/10px 2px repeat-x;animation:flowDash 1s linear infinite}
+.flow-line b{margin-left:8px;color:var(--acc-ink);white-space:nowrap}
+@keyframes flowDash{to{background-position:10px 0}}
+@media (prefers-reduced-motion:reduce){.feed-ico,.flow-line i{animation:none}}
+.tag{white-space:normal;text-align:center}.layers{grid-template-columns:repeat(6,minmax(0,1fr))}.layer>*{min-width:0}
