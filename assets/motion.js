@@ -135,6 +135,7 @@
     });
     document.querySelectorAll('.lesson, .challenge-block').forEach(function (l) { l.classList.add('mx', 'mx-bar'); mxEls.push(l); });
     document.querySelectorAll('.glance, .cta-section').forEach(function (g) { g.classList.add('mx', 'mx-sweep'); mxEls.push(g); });
+    document.querySelectorAll('.mx').forEach(function (el) { if (mxEls.indexOf(el) < 0) mxEls.push(el); });
     var mxo = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('mx-in'); mxo.unobserve(e.target); } });
     }, { threshold: 0.18, rootMargin: '0px 0px -40px 0px' });
