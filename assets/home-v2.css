@@ -119,3 +119,20 @@
 .thesis-band .stats{margin-top:56px}
 @media(max-width:860px){.thesis-card{grid-template-columns:1fr}.thesis-kicker{padding-top:0;margin-bottom:10px;grid-row:auto}}
 @media(max-width:640px){.thesis-band{padding:0 0 72px}.thesis-card{padding-top:32px}}
+
+/* Where I lead: three roles */
+.roles-sec{padding:104px 0}
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.role{background:#fff;border:1px solid var(--line-soft);border-radius:24px;padding:30px 28px 26px;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(0,0,0,.03);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.role:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.role-top{display:flex;align-items:center;gap:12px;padding-bottom:18px;margin-bottom:18px;border-bottom:3px solid var(--acc)}
+.role-k{font-size:13px;font-weight:700;color:var(--acc-ink);background:var(--acc-tint);border-radius:10px;padding:6px 9px}
+.role h3{font-size:21px;line-height:1.15;font-weight:700;letter-spacing:-.025em}
+.role-claim{font-size:19px;line-height:1.3;font-weight:600;letter-spacing:-.02em;color:var(--ink);margin-bottom:16px}
+.role-proof{flex:1;margin-bottom:20px}
+.role-proof li{position:relative;font-size:15px;line-height:1.5;color:var(--ink-2);padding:9px 0 9px 18px;border-top:1px solid var(--line-soft)}
+.role-proof li::before{content:'';position:absolute;left:0;top:17px;width:6px;height:6px;border-radius:50%;background:var(--acc)}
+.role-metric{font-size:14px;line-height:1.45;color:var(--muted);background:var(--acc-tint);border-radius:14px;padding:13px 15px}
+.role-metric b{color:var(--ink)}
+@media(max-width:1000px){.roles{grid-template-columns:1fr}}
+.role-top{min-height:84px}@media(max-width:1000px){.role-top{min-height:0}}

@@ -12,7 +12,7 @@
   var revealEls = document.querySelectorAll('.fu, .fi');
 
   /* ── Stagger: items inside grids reveal one after another ── */
-  var groups = ['.hero-copy', '.stats', '.pillars', '.traits', '.beliefs', '.lead6', '.ninety', '.card-grid', '.principles', '.caps', '.hero-metrics', '.mech', '.glance-grid', '.three-col'];
+  var groups = ['.hero-copy', '.stats', '.roles', '.pillars', '.traits', '.beliefs', '.lead6', '.ninety', '.card-grid', '.principles', '.caps', '.hero-metrics', '.mech', '.glance-grid', '.three-col'];
   groups.forEach(function (sel) {
     document.querySelectorAll(sel).forEach(function (g) {
       var kids = g.querySelectorAll(':scope > .fu, :scope > .fi, :scope > *');
@@ -236,7 +236,7 @@
   if (reduce || !finePointer) return;
 
   /* ── Cursor spotlight on cards ── */
-  document.querySelectorAll('.card, .pillar, .trait, .l6, .principle, .about-side, .decision, .glance, .role-box').forEach(function (c) {
+  document.querySelectorAll('.card, .role, .pillar, .trait, .l6, .principle, .about-side, .decision, .glance, .role-box').forEach(function (c) {
     c.classList.add('spot');
     c.addEventListener('pointermove', function (e) {
       var r = c.getBoundingClientRect();
