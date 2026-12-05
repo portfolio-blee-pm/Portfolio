@@ -116,7 +116,7 @@
   var mxGroups = [
     ['.hero-metrics', '.hm'], ['.glance-grid', ':scope > *'], ['.role-box', '.role-row'],
     ['.outcome-list', '.outcome-item'], ['.mech', '.pillar'], ['.timeline', '.tl-item'],
-    ['.three-col', ':scope > *'], ['.two-col', '.decision'], ['.layers', '.layer']
+    ['.three-col', ':scope > *'], ['.two-col', '.decision'], ['.layers', '.layer'], ['.ladder-tops', '.ltop'], ['.lheads', '.lhead'], ['.lbands', '.lband']
   ];
   var mxEls = [];
   if (!reduce && 'IntersectionObserver' in window) {
