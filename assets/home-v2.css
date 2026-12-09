@@ -326,3 +326,11 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;o
 .card-feature .card-cover{aspect-ratio:16/7}
 .card-cover{height:auto!important;max-height:none;flex:none;align-self:stretch}
 .card-cover{object-position:50% 40%}
+.xp-th{height:170px;perspective:1400px;border:1px solid rgba(0,0,0,.05);background:radial-gradient(120% 90% at 85% 0%,var(--acc-tint,#eef0f3),transparent 70%),linear-gradient(160deg,#fbfbfd,#eef0f3)}
+.xp-th::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(0,0,0,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.035) 1px,transparent 1px);background-size:22px 22px;-webkit-mask-image:radial-gradient(ellipse at center,#000 30%,transparent 80%);mask-image:radial-gradient(ellipse at center,#000 30%,transparent 80%)}
+.xp-sc{position:relative;width:190%;transform:scale(.52);padding:34px 30px}
+.xp-sc .smp{transform:rotateX(12deg) rotateY(-10deg) rotateZ(-1.5deg);box-shadow:0 40px 70px -28px rgba(20,30,45,.38),0 10px 20px -10px rgba(20,30,45,.18);border-radius:16px;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.xp-th:nth-child(2) .xp-sc .smp{transform:rotateX(12deg) rotateY(0) rotateZ(0)}
+.xp-th:nth-child(3) .xp-sc .smp{transform:rotateX(12deg) rotateY(10deg) rotateZ(1.5deg)}
+.xp-th:hover .xp-sc .smp{transform:none}
+.xp-th:hover{transform:translateY(-3px);box-shadow:0 22px 40px -24px rgba(20,30,45,.3)}
