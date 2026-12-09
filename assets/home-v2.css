@@ -321,3 +321,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;o
 @media(prefers-reduced-motion:reduce){.card:hover,.role:hover,.trait:hover,.l6:hover,.belief:hover,.cap:hover,.ai-p:hover,.smp:hover,.decision:hover,.btn:hover{transform:none}}
 .hero,.page-hero,.page-top{background:radial-gradient(900px 460px at 88% 8%,rgba(122,153,129,.16),transparent 62%),radial-gradient(760px 420px at 6% 0%,rgba(110,143,179,.15),transparent 62%),linear-gradient(180deg,#fbfbfd 0%,#fff 100%)}
 .nav-li{font-size:13px}
+.card-cover{display:block;width:calc(100% + 2px);aspect-ratio:16/9;object-fit:cover;border-radius:14px;margin:8px -1px 20px;border:1px solid #ececf0;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card:hover .card-cover{transform:scale(1.015)}
+.card-feature .card-cover{aspect-ratio:16/7}
+.card-cover{height:auto!important;max-height:none;flex:none;align-self:stretch}
+.card-cover{object-position:50% 40%}
