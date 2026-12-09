@@ -355,3 +355,5 @@ html{scroll-padding-top:64px}
 .sm-t td,.sm-t th{overflow-wrap:normal;word-break:normal;hyphens:none}
 .sm-t .pl{white-space:nowrap;padding:2px 6px;font-size:10px}
 .sm-ch,.sm-cr{grid-template-columns:84px 1fr}
+.nav-li{display:inline-flex;align-items:center;gap:6px;color:#0a66c2!important;font-weight:500}
+@media(max-width:700px){.nav-li span{display:none}}
