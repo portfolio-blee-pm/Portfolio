@@ -357,3 +357,47 @@ html{scroll-padding-top:64px}
 .sm-ch,.sm-cr{grid-template-columns:84px 1fr}
 .nav-li{display:inline-flex;align-items:center;gap:6px;color:#0a66c2!important;font-weight:500}
 @media(max-width:700px){.nav-li span{display:none}}
+.vx{margin:28px 0 8px;padding:26px 28px;background:#fff;border:1px solid #e5e5ea;border-radius:18px}
+.vx-cap{font-size:12px;font-weight:600;color:#86868b;margin-bottom:16px;letter-spacing:.01em}
+.vl{display:grid;grid-template-columns:190px 1fr;gap:16px;align-items:center;padding:7px 0}
+.vl-l b{display:block;font-size:14px}.vl-l span{font-size:12px;color:#86868b}
+.vl-t{display:grid;grid-template-columns:repeat(9,1fr);height:16px;background:repeating-linear-gradient(90deg,#f2f2f4 0 1px,transparent 1px calc(100%/9))}
+.vl-t i{grid-row:1;grid-column:calc(var(--s) + 1)/span var(--w);background:var(--acc);border-radius:8px;opacity:.85;transform-origin:left;transform:scaleX(0)}
+.fi.vis .vl-t i{animation:vxbar .9s calc(var(--d)*.15s + .2s) cubic-bezier(.2,.7,.2,1) forwards}
+.vl-ax{padding-top:2px}.vl-m{background:none;height:auto}.vl-m span{font-size:11px;color:#86868b;text-align:center}
+@keyframes vxbar{to{transform:scaleX(1)}}
+.vx-vs{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:22px}
+.vs-c{border-radius:14px;padding:18px 18px 6px;background:#f7f7f9}
+.vs-good{background:var(--acc-tint,#eef3ef)}
+.vs-c p{font-size:13px;color:#6e6e73;line-height:1.5}
+.vs-tr{position:relative;display:flex;align-items:center;gap:10px;margin:10px 0}
+.vs-tr span{font-size:12px;font-weight:600;width:96px;flex:none}
+.vs-tr i{flex:1;height:8px;border-radius:4px;background:#c7c7cc}
+.vs-bad .vs-tr:nth-child(3) i{margin-left:18px;margin-right:-18px}
+.vs-good .vs-tr i{background:var(--acc);height:10px}
+.vs-one span{width:120px}
+.vs-x{position:absolute;top:50%;margin-left:52px;transform:translate(-50%,-50%);width:18px;height:18px;border-radius:50%;background:#c0533f;color:#fff;font:700 11px/18px Inter,sans-serif;text-align:center;font-style:normal}
+.vs-r{position:absolute;top:50%;margin-left:66px;width:12px;height:12px;border-radius:50%;background:#fff;border:2.5px solid var(--acc);transform:translate(-50%,-50%) scale(0)}
+.fi.vis .vs-r{animation:vxpop .35s calc(var(--d)*.12s + .4s) forwards}
+@keyframes vxpop{to{transform:translate(-50%,-50%) scale(1)}}
+.cal-g{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.cal-d{min-height:86px;background:#f7f7f9;border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:5px;opacity:0;transform:translateY(6px)}
+.fi.vis .cal-d{animation:vxin .4s calc(var(--d)*.05s + .1s) forwards}
+@keyframes vxin{to{opacity:1;transform:none}}
+.cal-d>span{font-size:11px;color:#86868b;font-weight:600}
+.cal-launch{background:var(--acc-tint,#eef3ef)}
+.cal-d em,.cal-key span{font-style:normal;font-size:11px;font-weight:600;padding:3px 7px;border-radius:6px;line-height:1.3}
+.ev-pr{background:#e8eef6;color:#2f4f7a}.ev-lr{background:#f1e9f3;color:#6a3f74}.ev-gr{background:#fbf0dc;color:#8a5a12}.ev-ls{background:var(--acc);color:#fff}
+.cal-key{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.rs{padding:10px 0}.rs-h{display:flex;justify-content:space-between;font-size:14px;margin-bottom:8px}.rs-h span{color:#86868b}.rs-h strong{color:var(--acc-ink,#1d1d1f)}
+.rs-b{display:grid;gap:4px}.rs-b i{display:block;height:12px;border-radius:6px;width:var(--w);min-width:3px;transform-origin:left;transform:scaleX(0)}
+.rs-0{background:#d2d2d7}.rs-1{background:var(--acc)}
+.fi.vis .rs-0{animation:vxbar .7s .15s forwards}.fi.vis .rs-1{animation:vxbar .9s calc(var(--d)*.15s + .5s) cubic-bezier(.2,.7,.2,1) forwards}
+.rs-key{display:flex;gap:16px;margin-top:10px;font-size:12px;color:#86868b}.rs-key span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}.k0::before{background:#d2d2d7}.k1::before{background:var(--acc)}
+@media(max-width:760px){.vx{padding:18px}.vl{grid-template-columns:1fr;gap:6px}.vx-vs{grid-template-columns:1fr}.cal-g{grid-template-columns:repeat(5,minmax(0,1fr))}.cal-d{min-height:70px;padding:5px}.cal-d em{font-size:9.5px;padding:2px 4px}}
+@media(prefers-reduced-motion:reduce){.vx *{animation:none!important;transform:none!important;opacity:1!important}}
+.vs-tr i{position:relative}
+.vs-x,.vs-r{margin-left:0}
+.vs-one{flex-wrap:wrap;row-gap:10px}.vs-one span{width:100%}
+.vs-one i{flex-basis:100%}
+.vs-bad .vs-tr:nth-child(3) i{margin-right:0}
