@@ -257,3 +257,4 @@
   }
 })();
 document.querySelectorAll('.copy-email').forEach(function(b){b.addEventListener('click',function(){var t=b.querySelector('span');(navigator.clipboard?navigator.clipboard.writeText(b.dataset.email):Promise.reject()).then(function(){t.textContent='Copied'},function(){location.href='mailto:'+b.dataset.email});setTimeout(function(){t.textContent='Copy'},2000)})});
+document.querySelectorAll('.mchip').forEach(function(c){c.addEventListener('click',function(){document.querySelectorAll('.mchip').forEach(function(x){x.classList.toggle('on',x===c)});var f=c.dataset.f;document.querySelectorAll('.mand').forEach(function(m){m.classList.toggle('dim',f!=='all'&&m.dataset.co!==f)})})});
