@@ -256,3 +256,4 @@
     profile.addEventListener('pointerleave', function () { profile.style.transform = ''; });
   }
 })();
+document.querySelectorAll('.copy-email').forEach(function(b){b.addEventListener('click',function(){var t=b.querySelector('span');(navigator.clipboard?navigator.clipboard.writeText(b.dataset.email):Promise.reject()).then(function(){t.textContent='Copied'},function(){location.href='mailto:'+b.dataset.email});setTimeout(function(){t.textContent='Copy'},2000)})});
